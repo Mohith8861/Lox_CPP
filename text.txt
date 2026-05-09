@@ -1,0 +1,7 @@
+var greeting = "Hello, World!";
+print greeting;
+
+if (true) {
+  print "Math works!";
+  print 1 + 2 * 3;
+}
